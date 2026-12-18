@@ -1,0 +1,9 @@
+{
+  "name": "arena-de-circulos",
+  "version": "2.0.0",
+  "description": "Servidor en línea de Arena de Círculos (relay de salas + archivos del juego)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "ws": "^8.18.0" }
+}
